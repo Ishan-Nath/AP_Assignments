@@ -1,0 +1,71 @@
+/* Center the app */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  font-family: Arial, sans-serif;
+}
+
+/* Card styling */
+.todo-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Heading */
+.todo-card h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input + button container */
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+/* Input styling */
+.input-group input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Button styling */
+.input-group button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4e73df;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-group button:hover {
+  background-color: #2e59d9;
+}
+
+/* Todo list */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Todo item */
+li {
+  background: #f8f9fc;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  text-align: left;
+}
